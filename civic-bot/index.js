@@ -1,7 +1,7 @@
 const TelegramBot = require('node-telegram-bot-api').default;
 
 // 🔴 YOUR BOT TOKEN (Remove backslashes in the token string)
-const token = '8937553196:AAGyCjeWoyTgKF6ZI9CmljZMOVujLvGucj0';
+const token = 'token-will-be-here';
 
 const bot = new TelegramBot(token, { polling: true });
 
